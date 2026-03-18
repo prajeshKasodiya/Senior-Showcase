@@ -1,0 +1,30 @@
+packages:
+  "framer-motion": "For page transitions and scroll-triggered animations"
+  "react-type-animation": "For the animated typing text in the hero section"
+  "lucide-react": "For UI icons across all sections"
+  "react-countup": "For animated number counters in the Impact section"
+
+images:
+  - path: "artifacts/portfolio/public/images/avatar.png"
+    description: "A highly stylized, premium 3D illustration of a male software developer in a dark, neon-lit cinematic environment, holographic glowing elements, cyberpunk aesthetic"
+    aspect_ratio: "1:1"
+  - path: "artifacts/portfolio/public/images/proj-mobify.png"
+    description: "Abstract cinematic representation of an eCommerce app builder interface, dark mode, glowing purple and cyan ui elements floating in 3D space"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/proj-kgk.png"
+    description: "Premium luxury jewelry app concept art, dark background with golden and glowing white light accents, elegant and minimal"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/proj-healthy.png"
+    description: "Modern health and wellness eCommerce platform concept, dark mode, vibrant green and soft blue neon accents, clean data visualization"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/proj-snapjob.png"
+    description: "Real-time data dashboard concept art, glowing connection nodes, fast-moving data streams, deep navy background with electric cyan highlights"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/proj-saff.png"
+    description: "Sports and athletic eCommerce interface abstract design, high energy, dark slate background with sharp geometric neon violet accents"
+    aspect_ratio: "16:9"
+
+notes:
+  - This is a purely frontend, single-page portfolio application.
+  - Smooth scrolling relies on native CSS scroll-behavior.
+  - Dark mode is default, handled via a custom hook toggling the 'dark' class on the document element.
